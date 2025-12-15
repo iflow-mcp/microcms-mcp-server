@@ -1,5 +1,5 @@
 {
-  "name": "microcms-mcp-server",
+  "name": "@iflow-mcp/microcms-mcp-server",
   "version": "0.6.0",
   "description": "microCMS MCP Bundle - microCMSのコンテンツAPIやマネジメントAPIを利用し、LLMからコンテンツ管理ができるMCP Bundle",
   "main": "dist/index.js",
